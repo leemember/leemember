@@ -24,16 +24,3 @@
 | --- | --- |
 | 협업 | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-292961?style=flat-square&logo=gitlab&logoColor=FC6D26) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-222222?style=flat-square&logo=notion&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-1868DB?style=flat-square&logo=confluence&logoColor=white) |
 | AI | ![Claude Code](https://img.shields.io/badge/Claude_Code-9D4C32?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-6759CC?style=flat-square) ![ChatGPT](https://img.shields.io/badge/ChatGPT-146B59?style=flat-square) |
-
-## 사용해 본 기술과 도구
-
-| 분야 | 기술 · 도구 |
-| --- | --- |
-| 웹 기본기 | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square) |
-| 상태 관리 | ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white) ![MobX](https://img.shields.io/badge/MobX-9D4B18?style=flat-square&logo=mobx&logoColor=white) · Redux-Saga |
-| 스타일링 | ![styled-components](https://img.shields.io/badge/styled--components-94365D?style=flat-square&logo=styledcomponents&logoColor=white) ![SCSS](https://img.shields.io/badge/SCSS-9B3C71?style=flat-square&logo=sass&logoColor=white) ![Emotion](https://img.shields.io/badge/Emotion-8A477B?style=flat-square) ![vanilla-extract](https://img.shields.io/badge/vanilla--extract-6746A5?style=flat-square) |
-| UI 컴포넌트 / 폼 | shadcn/ui, React Hook Form, Storybook |
-| Web3 | wagmi, viem, RainbowKit, EIP-712 |
-| 모니터링 | Lighthouse, Datadog, Google Analytics |
-| 인프라 / 배포 | Amazon S3, Cloudflare, NGINX, Docker, Kubernetes, GitHub Actions, Argo CD, FTP |
-
