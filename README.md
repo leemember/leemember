@@ -1,38 +1,26 @@
 <div align="center">
-
-# Hello, I'm HyunJu👏
-
-<img src="https://2.gall-gif.com/hygall/files/attach/images/82/557/552/189/1786b119778bb1ca718047c3a20e7285.gif" />
-
-## ✨ Front-end Stack ✨
-
-<div>
-<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=HTML5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-F68212?style=flat-square&logo=CSS3&logoColor=white"/>
-<img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=Sass&logoColor=white"/>
-<img src="https://img.shields.io/badge/StyledComponents/Emotion-DB7093?style=flat-square&logo=Styled-components&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=Redux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Mobx-FF9955?style=flat-square&logo=Mobx&logoColor=white"/>
-<img src="https://img.shields.io/badge/Recoil-FD2251?style=flat-square&logo=Recoil&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Next-000000?style=flat-square&logo=Next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/ReactQuery-0000123?style=flat-square&logo=ReactQuery&logoColor=white"/>
+  <h1>안녕하세요, 프론트엔드 개발자 이현주입니다 👋</h1>
+  <p>React와 Vue 생태계에서 사용자 화면을 만들고,<br>개발하며 마주친 문제와 해결 과정을 기록합니다.</p>
+  <p>
+    <a href="https://velog.io/@leemember"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&amp;logo=velog&amp;logoColor=white" alt="HyunJu의 기술 블로그"></a>
+    <img src="https://hits.sh/github.com/leemember.svg?view=today-total&amp;style=flat-square&amp;label=Today%20%2F%20Total&amp;color=6759CC" alt="프로필 조회 수 (오늘 / 누적)">
+  </p>
 </div>
 
-## ✨ Cowork tools ✨
+## 주로 사용하는 기술
 
-<div>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=GitHub&logoColor=white"/>
-<img src="https://img.shields.io/badge/Zeplin-FFE4AF?style=flat-square&logo=Zotero&logoColor=black"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=Figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=Postman&logoColor=white"/>
-</div>
+| 분야 | 기술 |
+| --- | --- |
+| 프레임워크 · UI | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Nuxt](https://img.shields.io/badge/Nuxt-002E3B?style=flat-square&logo=nuxt&logoColor=00DC82) ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D) |
+| 언어 | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222) |
+| 스타일링 | ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) |
+| 상태 관리 | ![Recoil](https://img.shields.io/badge/Recoil-3578E5?style=flat-square) ![Zustand](https://img.shields.io/badge/Zustand-654735?style=flat-square) |
+| API 요청 · 서버 상태 | ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white) ![TanStack Query (React Query)](https://img.shields.io/badge/TanStack_Query_(React_Query)-292032?style=flat-square&logo=reactquery&logoColor=FF4154) |
+| 빌드 도구 | ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![webpack](https://img.shields.io/badge/webpack-1C3545?style=flat-square&logo=webpack&logoColor=8DD6F9) |
 
-<br />
+## 협업 · AI 도구
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=leemember&show_icons=true&theme=dracula)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=leemember&layout=compact)](https://github.com/leemember/github-readme-stats)
-
-</div>
+| 분야 | 도구 |
+| --- | --- |
+| 협업 | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-292961?style=flat-square&logo=gitlab&logoColor=FC6D26) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-222222?style=flat-square&logo=notion&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-1868DB?style=flat-square&logo=confluence&logoColor=white) |
+| AI | ![Claude Code](https://img.shields.io/badge/Claude_Code-9D4C32?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-6759CC?style=flat-square) ![ChatGPT](https://img.shields.io/badge/ChatGPT-146B59?style=flat-square) |
