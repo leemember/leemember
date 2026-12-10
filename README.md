@@ -18,7 +18,7 @@
 | API 요청 / 서버 상태 | ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white) ![TanStack Query (React Query)](https://img.shields.io/badge/TanStack_Query_(React_Query)-292032?style=flat-square&logo=reactquery&logoColor=FF4154) |
 | 빌드 도구 | ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![webpack](https://img.shields.io/badge/webpack-1C3545?style=flat-square&logo=webpack&logoColor=8DD6F9) |
 
-## 협업 · AI 도구
+## 협업 & AI 도구
 
 | 분야 | 도구 |
 | --- | --- |
